@@ -1,8 +1,6 @@
-[&laquo; 返回首頁](../README-zh-Hant.md) | [English](vpn-book.md) | [简体中文](vpn-book-zh.md) | [繁體中文](vpn-book-zh-Hant.md) | [日本語](vpn-book-ja.md)
+[&laquo; IPsec VPN 專案](../README-zh-Hant.md) | [English](vpn-book.md) | [简体中文](vpn-book-zh.md) | [繁體中文](vpn-book-zh-Hant.md) | [日本語](vpn-book-ja.md)
 
 # VPN 與隱私相關書籍
-
-[首次架設 VPN](#架設自己的-vpn-伺服器ipsec-vpnopenvpn-與-wireguard-實作指南) · [VPN 完整指南](#架設自己的-vpn-伺服器ipsec-vpnopenvpn-與-wireguard-完整指南) · [日常隱私保護](#privacy-tools-in-the-age-of-ai)
 
 ## 架設自己的 VPN 伺服器：IPsec VPN、OpenVPN 與 WireGuard 實作指南
 

@@ -1,8 +1,6 @@
-[&laquo; トップページへ戻る](../README-ja.md) | [English](vpn-book.md) | [简体中文](vpn-book-zh.md) | [繁體中文](vpn-book-zh-Hant.md) | [日本語](vpn-book-ja.md)
+[&laquo; IPsec VPN プロジェクト](../README-ja.md) | [English](vpn-book.md) | [简体中文](vpn-book-zh.md) | [繁體中文](vpn-book-zh-Hant.md) | [日本語](vpn-book-ja.md)
 
 # VPNとプライバシーに関する本
-
-[初めてのVPNサーバー](#vpnサーバーの構築方法-ステップバイステップガイド)・[VPN完全ガイド](#vpnサーバー完全ガイド-クラウド上で自前のvpnを構築するには)・[日常のプライバシー保護](#privacy-tools-in-the-age-of-ai)
 
 ## VPNサーバーの構築方法: ステップバイステップガイド
 

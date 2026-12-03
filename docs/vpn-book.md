@@ -1,8 +1,6 @@
-[&laquo; Back to home page](../README.md) | [English](vpn-book.md) | [简体中文](vpn-book-zh.md) | [繁體中文](vpn-book-zh-Hant.md) | [日本語](vpn-book-ja.md)
+[&laquo; Setup IPsec VPN](../README.md) | [English](vpn-book.md) | [简体中文](vpn-book-zh.md) | [繁體中文](vpn-book-zh-Hant.md) | [日本語](vpn-book-ja.md)
 
 # VPN and privacy books
-
-[First VPN server](#build-your-own-vpn-server-a-step-by-step-guide) · [Comprehensive VPN guide](#set-up-your-own-ipsec-vpn-openvpn-and-wireguard-server) · [Everyday privacy](#privacy-tools-in-the-age-of-ai)
 
 ## Build Your Own VPN Server: A Step by Step Guide
 
