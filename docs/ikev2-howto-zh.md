@@ -28,6 +28,7 @@ Libreswan 支持通过使用 RSA 签名算法的 X.509 Machine Certificates 来�
 * [OS X (macOS)](#os-x-macos)
 * [iOS (iPhone/iPad)](#ios)
 * [Android](#android)
+* [HarmonyOS（Mate X6 真机验证）](ikev2-harmonyos-zh.md)
 * [Chrome OS (Chromebook)](#chrome-os)
 * [Linux](#linux)
 * [MikroTik RouterOS](#routeros)
