@@ -20,9 +20,9 @@ IPsecサーバーとして[Libreswan](https://libreswan.org/)を使用し、L2TP
 
 **こちらも利用可能：**
 
+- **本：** [VPNサーバーの構築方法](docs/vpn-book-ja.md)・[The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 - **Docker VPN：** [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server)、[WireGuard](https://github.com/hwdsl2/docker-wireguard)、[OpenVPN](https://github.com/hwdsl2/docker-openvpn)、[Headscale](https://github.com/hwdsl2/docker-headscale)
 - **AI：** [セルフホストAIスタック](https://github.com/hwdsl2/self-hosted-ai-stack)：ローカルLLM、チャット、RAG、音声、AIツール向け
-- **本：** [VPNとプライバシー](docs/vpn-book-ja.md)・[The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## クイックスタート
 
