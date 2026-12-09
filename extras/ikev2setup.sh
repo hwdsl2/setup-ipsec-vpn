@@ -182,7 +182,7 @@ confirm_or_abort() {
 show_header() {
 cat <<'EOF'
 
-IKEv2 Script   Copyright (c) 2020-2026 Lin Song   6 Sep 2026
+IKEv2 Script   Copyright (c) 2020-2026 Lin Song   8 Dec 2026
 
 EOF
 }
@@ -825,7 +825,8 @@ export_p12_file() {
   p12_file="$export_dir$client_name.p12"
   p12_file_enc="$export_dir$client_name.enc.p12"
   pk12util -W "$p12_password" -d "$CERT_DB" -n "$client_name" -o "$p12_file_enc" >/dev/null || exit 1
-  if [ "$os_ver" = "bookwormsid" ] || openssl version 2>/dev/null | grep -q "^OpenSSL 3"; then
+  if [ "$os_ver" = "bookwormsid" ] \
+    || openssl pkcs12 -help 2>&1 | grep -E '^[[:space:]]+-legacy([[:space:]]|$)' >/dev/null; then
     ca_crt="$export_dir$client_name.ca.crt"
     client_crt="$export_dir$client_name.client.crt"
     client_key="$export_dir$client_name.client.key"
